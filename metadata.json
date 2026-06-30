@@ -1,0 +1,6 @@
+{
+  "name": "Jann Chetna",
+  "description": "An eco-friendly civic consciousness and public hazard reporting platform. Empowers citizens to report public safety issues, play educational games to earn Civic Coins, and connect directly with municipal authorities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
